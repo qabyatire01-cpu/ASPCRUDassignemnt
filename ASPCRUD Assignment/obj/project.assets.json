@@ -3476,11 +3476,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\hp\\Documents\\ASPCRUD Assignment\\ASPCRUD Assignment\\ASPCRUD Assignment.csproj",
+      "projectUniqueName": "C:\\Users\\hp\\Documents\\GitHub\\ASPCRUDassignemnt\\ASPCRUD Assignment\\ASPCRUD Assignment.csproj",
       "projectName": "ASPCRUD Assignment",
-      "projectPath": "C:\\Users\\hp\\Documents\\ASPCRUD Assignment\\ASPCRUD Assignment\\ASPCRUD Assignment.csproj",
+      "projectPath": "C:\\Users\\hp\\Documents\\GitHub\\ASPCRUDassignemnt\\ASPCRUD Assignment\\ASPCRUD Assignment.csproj",
       "packagesPath": "C:\\Users\\hp\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\hp\\Documents\\ASPCRUD Assignment\\ASPCRUD Assignment\\obj\\",
+      "outputPath": "C:\\Users\\hp\\Documents\\GitHub\\ASPCRUDassignemnt\\ASPCRUD Assignment\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\hp\\AppData\\Roaming\\NuGet\\NuGet.Config"
